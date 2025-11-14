@@ -1,0 +1,37 @@
+# Java
+*.class
+# Package files
+*.jar
+*.war
+*.ear
+
+# Eclipse & project files
+.classpath
+.project
+.settings/
+
+# VSCode
+.vscode/*.code-workspace
+
+# IDEA
+.idea/
+*.iml
+
+# Build output
+bin/
+
+# Logs and temp files
+*.log
+*.tmp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ
+out/
+
+# Optional: keep lib folder (contains mysql jar). If you prefer not to commit large jars, remove lib/ from repo and update this file accordingly.
+# If you want to ignore the jar, uncomment the next line
+# lib/
