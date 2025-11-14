@@ -853,6 +853,7 @@ System.out.println("User: " + USER);
 ```
 
 ### Log Files
+
 Check for logs in:
 - `bin/` directory (runtime exceptions)
 - MySQL error log (`/var/log/mysql/error.log` on Linux)
@@ -921,8 +922,7 @@ SOFTWARE.
 ## 📞 Support
 
 For issues, questions, or contributions:
-- **GitHub Issues**: [Create an issue](https://github.com/yourusername/CompanyRetailerSystem/issues)
-- **Email**: support@companyretailer.com
+- **Email**: ss2003hks@gmail.com
 - **Documentation**: See `JAVA21_UPGRADE.md` and `FIXES_SUMMARY.md`
 
 ---
@@ -931,7 +931,6 @@ For issues, questions, or contributions:
 
 - **Java Community**: For Java 21 LTS
 - **Oracle/MySQL**: For MySQL database and JDBC driver
-- **Contributors**: All contributors to this project
 
 ---
 
@@ -943,7 +942,6 @@ For issues, questions, or contributions:
 - **Database Tables**: 3 (users, products, orders)
 - **Supported Roles**: 2 (admin, retailer)
 - **Java Version**: 21 LTS (Bytecode 65)
-- **Development Time**: Active
 
 ---
 
